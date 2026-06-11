@@ -2,7 +2,7 @@
 
 A **console-based Address Book application** written in **C**, designed to help users manage contact information efficiently.  
 
-The project demonstrates **file handling, modular programming, and input validation** — making it ideal for beginners learning C programming.
+The project demonstrates **file handling, modular programming, and input validation.**
 
 ---
 
